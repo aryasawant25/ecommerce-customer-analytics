@@ -31,7 +31,7 @@ Python (Pandas, NumPy, Matplotlib, Seaborn), SQL, Power BI
   segments rather than broad-based campaigns
 
 ## Dashboard Preview
-![dashboard](images/powerbi-ecommerce-dashboard.png)
+![dashboard](Images/powerbi-ecommerce-dashboard.png)
 
 ## How to Run
 ```
